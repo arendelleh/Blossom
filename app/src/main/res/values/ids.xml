@@ -1,0 +1,9 @@
+<resources>
+    <item name="period_notes" type="id" />
+    <item name="daily_notes" type="id" />
+    <item name="lesson_search" type="id" />
+    <item name="reminder_enabled" type="id" />
+    <item name="reminder_estimate" type="id" />
+    <item name="reminder_manual" type="id" />
+    <item name="reminder_lead" type="id" />
+</resources>
