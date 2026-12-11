@@ -38,4 +38,3 @@ The debug APK is `app/build/outputs/apk/debug/app-debug.apk`.
 
 Tests include 29 JVM tests and 14 emulator tests covering database CRUD/persistence, duplicate dates, migration, foreign keys, bookmark/completion persistence, wrong-answer rejection, navigation, required inputs, search empty states, and draft recreation. Database tests use a separate temporary database and remove it afterward. Screen tests do not save personal tracking records.
 
-Formal submission documentation and filename personalization remain separate work. Review and understand the implementation, verify the educational lessons, and accurately declare actual AI assistance according to the course policy.
